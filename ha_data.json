@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:15:01.329540",
+  "timestamp": "2026-11-29T17:30:01.852888",
   "data": [
     {
       "entity_id": "sensor.eta_192_168_178_89_sys_aussentemperatur",
@@ -21,7 +21,7 @@
     },
     {
       "entity_id": "sensor.pv_power",
-      "state": "9",
+      "state": "0",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "W",
@@ -40,7 +40,7 @@
     },
     {
       "entity_id": "sensor.active_power",
-      "state": "10",
+      "state": "11",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "W",
@@ -48,18 +48,18 @@
         "icon": "mdi:transmission-tower",
         "friendly_name": "aktuelle Netzeinspeisung"
       },
-      "last_changed": "2026-11-29T16:15:00.413503+00:00",
-      "last_reported": "2026-11-29T16:15:00.413503+00:00",
-      "last_updated": "2026-11-29T16:15:00.413503+00:00",
+      "last_changed": "2026-11-29T16:30:01.410575+00:00",
+      "last_reported": "2026-11-29T16:30:01.410575+00:00",
+      "last_updated": "2026-11-29T16:30:01.410575+00:00",
       "context": {
-        "id": "01M8M1D79XXQ7SW0WQGASRCAG9",
+        "id": "01M8M28Q62CKF46MSQFQ4FPBNC",
         "parent_id": null,
         "user_id": null
       }
     },
     {
       "entity_id": "sensor.house_consumption",
-      "state": "338",
+      "state": "421",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "W",
@@ -67,18 +67,18 @@
         "icon": "mdi:power-plug-outline",
         "friendly_name": "aktueller Verbrauch"
       },
-      "last_changed": "2026-11-29T16:15:00.430885+00:00",
-      "last_reported": "2026-11-29T16:15:00.430885+00:00",
-      "last_updated": "2026-11-29T16:15:00.430885+00:00",
+      "last_changed": "2026-11-29T16:30:01.427566+00:00",
+      "last_reported": "2026-11-29T16:30:01.427566+00:00",
+      "last_updated": "2026-11-29T16:30:01.427566+00:00",
       "context": {
-        "id": "01M8M1D7AEZ7PQAHQQ99PWJTR6",
+        "id": "01M8M28Q6K9K9DZ2MAP8GQQ9BE",
         "parent_id": null,
         "user_id": null
       }
     },
     {
       "entity_id": "sensor.battery_state_of_charge",
-      "state": "76",
+      "state": "71",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "%",
@@ -86,11 +86,11 @@
         "icon": "mdi:battery-high",
         "friendly_name": "Ladezustand Batterie"
       },
-      "last_changed": "2026-11-29T16:13:39.439783+00:00",
-      "last_reported": "2026-11-29T16:13:39.439783+00:00",
-      "last_updated": "2026-11-29T16:13:39.439783+00:00",
+      "last_changed": "2026-11-29T16:25:49.440774+00:00",
+      "last_reported": "2026-11-29T16:25:49.440774+00:00",
+      "last_updated": "2026-11-29T16:25:49.440774+00:00",
       "context": {
-        "id": "01M8M1AR7FDP6V82J8JP3MGSG3",
+        "id": "01M8M21140M4D46XZZTFRCQANG",
         "parent_id": null,
         "user_id": null
       }
