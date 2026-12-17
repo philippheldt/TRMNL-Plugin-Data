@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-17T15:00:01.851098",
+  "timestamp": "2026-12-17T15:15:02.709652",
   "data": [
     {
       "entity_id": "sensor.eta_192_168_178_89_sys_aussentemperatur",
-      "state": "10.7",
+      "state": "10.4",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "\u00b0C",
         "device_class": "temperature",
         "friendly_name": "Au\u00dfentemperatur"
       },
-      "last_changed": "2026-12-17T13:53:47.937170+00:00",
-      "last_reported": "2026-12-17T13:53:47.937170+00:00",
-      "last_updated": "2026-12-17T13:53:47.937170+00:00",
+      "last_changed": "2026-12-17T14:08:47.938582+00:00",
+      "last_reported": "2026-12-17T14:08:47.938582+00:00",
+      "last_updated": "2026-12-17T14:08:47.938582+00:00",
       "context": {
-        "id": "01MA24FKD1HPBZBC5HY7Q3ESQX",
+        "id": "01MA25B2A21P5B10MV81W5STG4",
         "parent_id": null,
         "user_id": null
       }
     },
     {
       "entity_id": "sensor.pv_power",
-      "state": "823",
+      "state": "542",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "W",
@@ -29,18 +29,18 @@
         "icon": "mdi:solar-power",
         "friendly_name": "aktuelle PV Leistung"
       },
-      "last_changed": "2026-12-17T13:59:58.404404+00:00",
-      "last_reported": "2026-12-17T13:59:58.404404+00:00",
-      "last_updated": "2026-12-17T13:59:58.404404+00:00",
+      "last_changed": "2026-12-17T14:14:04.406030+00:00",
+      "last_reported": "2026-12-17T14:14:04.406030+00:00",
+      "last_updated": "2026-12-17T14:14:04.406030+00:00",
       "context": {
-        "id": "01MA24TX64JX9SW6G2TGMJ9TV8",
+        "id": "01MA25MQBPW3RRVHE9FR2GKZ77",
         "parent_id": null,
         "user_id": null
       }
     },
     {
       "entity_id": "sensor.active_power",
-      "state": "22",
+      "state": "7",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "W",
@@ -48,18 +48,18 @@
         "icon": "mdi:transmission-tower",
         "friendly_name": "aktuelle Netzeinspeisung"
       },
-      "last_changed": "2026-12-17T13:59:58.413276+00:00",
-      "last_reported": "2026-12-17T13:59:58.413276+00:00",
-      "last_updated": "2026-12-17T13:59:58.413276+00:00",
+      "last_changed": "2026-12-17T14:15:00.405972+00:00",
+      "last_reported": "2026-12-17T14:15:00.405972+00:00",
+      "last_updated": "2026-12-17T14:15:00.405972+00:00",
       "context": {
-        "id": "01MA24TX6D2CFB042Q281Q99TQ",
+        "id": "01MA25PE1NB37YS8W8ZTY53X7G",
         "parent_id": null,
         "user_id": null
       }
     },
     {
       "entity_id": "sensor.house_consumption",
-      "state": "466",
+      "state": "504",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "W",
@@ -67,18 +67,18 @@
         "icon": "mdi:power-plug-outline",
         "friendly_name": "aktueller Verbrauch"
       },
-      "last_changed": "2026-12-17T13:59:58.425288+00:00",
-      "last_reported": "2026-12-17T13:59:58.425288+00:00",
-      "last_updated": "2026-12-17T13:59:58.425288+00:00",
+      "last_changed": "2026-12-17T14:15:00.422463+00:00",
+      "last_reported": "2026-12-17T14:15:00.422463+00:00",
+      "last_updated": "2026-12-17T14:15:00.422463+00:00",
       "context": {
-        "id": "01MA24TX6SQDB2HHEEY3637BYP",
+        "id": "01MA25PE26S0FXND6Y04EHXGWE",
         "parent_id": null,
         "user_id": null
       }
     },
     {
       "entity_id": "sensor.battery_state_of_charge",
-      "state": "20",
+      "state": "19",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "%",
@@ -86,11 +86,11 @@
         "icon": "mdi:battery-high",
         "friendly_name": "Ladezustand Batterie"
       },
-      "last_changed": "2026-12-17T13:37:57.445290+00:00",
-      "last_reported": "2026-12-17T13:37:57.445290+00:00",
-      "last_updated": "2026-12-17T13:37:57.445290+00:00",
+      "last_changed": "2026-12-17T14:06:45.427157+00:00",
+      "last_reported": "2026-12-17T14:06:45.427157+00:00",
+      "last_updated": "2026-12-17T14:06:45.427157+00:00",
       "context": {
-        "id": "01MA23JK65J18790YCD8H8KJEM",
+        "id": "01MA257ANKSKGT4XWG0FH117N6",
         "parent_id": null,
         "user_id": null
       }
