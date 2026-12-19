@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-19T16:45:01.745240",
+  "timestamp": "2026-12-19T17:00:01.577942",
   "data": [
     {
       "entity_id": "sensor.eta_192_168_178_89_sys_aussentemperatur",
-      "state": "11.1",
+      "state": "11.2",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "\u00b0C",
         "device_class": "temperature",
         "friendly_name": "Au\u00dfentemperatur"
       },
-      "last_changed": "2026-12-19T15:39:51.922706+00:00",
-      "last_reported": "2026-12-19T15:44:51.922293+00:00",
-      "last_updated": "2026-12-19T15:39:51.922706+00:00",
+      "last_changed": "2026-12-19T15:55:51.944750+00:00",
+      "last_reported": "2026-12-19T15:56:51.931751+00:00",
+      "last_updated": "2026-12-19T15:55:51.944750+00:00",
       "context": {
-        "id": "01MA7FB87J289GX34AHM0R0VR4",
+        "id": "01MA7G8HR8CSA9W2Q029W5PFSF",
         "parent_id": null,
         "user_id": null
       }
     },
     {
       "entity_id": "sensor.pv_power",
-      "state": "98",
+      "state": "33",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "W",
@@ -40,7 +40,7 @@
     },
     {
       "entity_id": "sensor.active_power",
-      "state": "5",
+      "state": "-505",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "W",
@@ -48,18 +48,18 @@
         "icon": "mdi:transmission-tower",
         "friendly_name": "aktuelle Netzeinspeisung"
       },
-      "last_changed": "2026-12-19T15:45:00.409424+00:00",
-      "last_reported": "2026-12-19T15:45:00.409424+00:00",
-      "last_updated": "2026-12-19T15:45:00.409424+00:00",
+      "last_changed": "2026-12-19T16:00:01.401184+00:00",
+      "last_reported": "2026-12-19T16:00:01.401184+00:00",
+      "last_updated": "2026-12-19T16:00:01.401184+00:00",
       "context": {
-        "id": "01MA7FMNFSZC63MQP12C1EF490",
+        "id": "01MA7GG5BSVGCBS1XEMP4XB835",
         "parent_id": null,
         "user_id": null
       }
     },
     {
       "entity_id": "sensor.house_consumption",
-      "state": "1077",
+      "state": "1337",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "W",
@@ -67,18 +67,18 @@
         "icon": "mdi:power-plug-outline",
         "friendly_name": "aktueller Verbrauch"
       },
-      "last_changed": "2026-12-19T15:45:00.426676+00:00",
-      "last_reported": "2026-12-19T15:45:00.426676+00:00",
-      "last_updated": "2026-12-19T15:45:00.426676+00:00",
+      "last_changed": "2026-12-19T16:00:01.417833+00:00",
+      "last_reported": "2026-12-19T16:00:01.417833+00:00",
+      "last_updated": "2026-12-19T16:00:01.417833+00:00",
       "context": {
-        "id": "01MA7FMNGAQ627RPME56G9N4NF",
+        "id": "01MA7GG5C9PBNZNS0E6R9PTEVY",
         "parent_id": null,
         "user_id": null
       }
     },
     {
       "entity_id": "sensor.battery_state_of_charge",
-      "state": "9",
+      "state": "5",
       "attributes": {
         "state_class": "measurement",
         "unit_of_measurement": "%",
@@ -86,11 +86,11 @@
         "icon": "mdi:battery-high",
         "friendly_name": "Ladezustand Batterie"
       },
-      "last_changed": "2026-12-19T15:40:49.432557+00:00",
-      "last_reported": "2026-12-19T15:45:00.431461+00:00",
-      "last_updated": "2026-12-19T15:40:49.432557+00:00",
+      "last_changed": "2026-12-19T15:55:32.428790+00:00",
+      "last_reported": "2026-12-19T15:57:22.434572+00:00",
+      "last_updated": "2026-12-19T15:55:32.428790+00:00",
       "context": {
-        "id": "01MA7FD0CRQ1EBE0TY7NB8KYZF",
+        "id": "01MA7G7YPCRV9V613HCRZSH1JX",
         "parent_id": null,
         "user_id": null
       }
